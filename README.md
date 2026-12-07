@@ -163,6 +163,10 @@ Curated list of open-source frameworks, desktop mascot runtimes, 3D VRM/Live2D e
     [![Stars](https://img.shields.io/github/stars/Shark-777/AI-Avatar?style=social&color=white)](https://github.com/Shark-777/AI-Avatar/stargazers)  
     Tauri & React floating desktop AI companion featuring local SQLite memory, screen vision OCR/analysis, and interactive UI overlays.
 
+24. **[smresponsibilities/diypets](https://github.com/smresponsibilities/diypets)**
+[![Stars](https://img.shields.io/github/stars/smresponsibilities/diypets?style=social&color=white)](https://github.com/smresponsibilities/diypets/stargazers)
+Cross-platform desktop mascot engine in Rust with multi-pet herds, a sprite studio, and a built-in MCP server that coding agents use to trigger pet reactions, speech bubbles, toys, and SVG-created mascots. MIT or Apache-2.0.
+
 ---
 
 ## 🛠️ Getting Started & Tech Stack Combinations
